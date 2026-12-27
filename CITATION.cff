@@ -9,6 +9,7 @@ authors:
     affiliation: "Universitas Muhammadiyah Prof. DR. HAMKA (UHAMKA)"
 repository-code: "https://github.com/Goldcode1618/Smartwall-WPT-Simulation"
 license: "Apache-2.0"
+doi: "10.5281/zenodo.25689431"
 keywords:
   - "Wireless Power Transfer"
   - "Reconfigurable Intelligent Surfaces"
